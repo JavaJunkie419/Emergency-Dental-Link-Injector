@@ -1,0 +1,4 @@
+url,links_html
+https://example.com/blog/sample-page,"<div class=""related-links""><strong>Related Resources:</strong><ul><li><a href=""https://example.com/guide-one"">Getting Started Guide</a></li><li><a href=""https://example.com/best-practices"">Best Practices</a></li></ul></div>"
+https://example.com/products/overview,"<p><strong>More Information:</strong></p><ul><li><a href=""https://example.com/pricing"">Pricing Options</a></li><li><a href=""https://example.com/faq"">FAQ</a></li><li><a href=""https://example.com/contact"">Contact Us</a></li></ul>"
+https://example.com/about,"<section><h3>Related Pages</h3><p>Interested in learning more?</p><ul><li><a href=""https://example.com/team"">Meet Our Team</a></li><li><a href=""https://example.com/careers"">Career Opportunities</a></li></ul></section>"

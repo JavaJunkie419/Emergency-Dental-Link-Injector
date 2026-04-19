@@ -1,0 +1,31 @@
+{
+  "name": "wordpress-page-updater",
+  "version": "1.0.0",
+  "description": "Update WordPress pages with related links via REST API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "ui": "node server.js"
+  },
+  "keywords": [
+    "wordpress",
+    "rest-api",
+    "automation",
+    "csv"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.0.0",
+    "express": "^5.2.1",
+    "ftp": "^0.3.10",
+    "multer": "^2.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
